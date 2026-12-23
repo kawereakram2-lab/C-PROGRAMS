@@ -1,0 +1,12 @@
+Name: [Member 5 full name]
+Registration number: [Registration number]
+Role: [Assigned role]
+
+What I produced:
+- [List only the files or work you personally created.]
+
+My main commits:
+- [Short commit ID] [Commit message]
+- [Short commit ID] [Commit message]
+
+I confirm that the work and commits listed above are my own.
